@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7efe3">
+  <meta name="description" content="Ciao, Balognese! Маленькое итальянское приключение с очень серьёзным кабаном.">
+  <title>Ciao, Balognese!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="scene">
+    <div class="topline">
+      <span class="stamp">TRATTORIA DEL CINGHIALE</span>
+      <span class="edition">EDIZIONE SPECIALE · № 001</span>
+    </div>
+
+    <section class="hero" aria-labelledby="main-title">
+      <div class="sunburst" aria-hidden="true"></div>
+      <div class="pasta pasta-one" aria-hidden="true">✳</div>
+      <div class="pasta pasta-two" aria-hidden="true">✳</div>
+      <div class="image-wrap" id="pig">
+        <img src="assets/balognese.jpg" alt="Кабан в бежевом плаще и шляпе стоит среди тарелок спагетти болоньезе">
+        <span class="image-hint">CLICCA IL SIGNORE</span>
+      </div>
+
+      <div class="title-card">
+        <p class="eyebrow">IL PIATTO DEL GIORNO</p>
+        <h1 id="main-title">Ciao,<br><em>Balognese!</em></h1>
+        <p class="subtitle">Сеньор Кабаньезе уже накрыл на стол.</p>
+        <button class="sound-button" id="sound-button" type="button" aria-pressed="false">
+          <span class="sound-icon" aria-hidden="true">▶</span>
+          <span class="sound-label">Включить саундтрек</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="bottomline">
+      <span>FATTO CON AMORE E RAGÙ</span>
+      <span class="hint" id="message" aria-live="polite">Нажми на кабана — он кое-что скажет.</span>
+      <span>BUON APPETITO!</span>
+    </div>
+    <audio id="soundtrack" src="assets/balognese.mp3" preload="metadata" loop></audio>
+  </main>
+</body>
+</html>
